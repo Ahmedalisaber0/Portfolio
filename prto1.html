@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ahmed Ali Saber | ML Portfolio</title>
+<style>
+* { margin:0; padding:0; box-sizing:border-box; }
+body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background:#f0f4f8; color:#333; line-height:1.6; scroll-behavior: smooth; }
+
+/* Header */
+header { background:#1e3a8a; color:white; padding:60px 20px; text-align:center; }
+header h1 { font-size:2.8em; margin-bottom:10px; }
+header p { font-size:1.2em; margin-bottom:8px; }
+header a { color:#ffdd57; margin:0 10px; text-decoration:none; transition:0.3s; }
+header a:hover { color:white; }
+.btn-cv { background:#ffdd57; color:#1e3a8a; padding:8px 16px; border-radius:6px; font-weight:bold; text-decoration:none; transition:0.3s; display:inline-block; }
+.btn-cv:hover { background:#fff; color:#1e3a8a; transform: scale(1.05); }
+
+/* Section */
+section { padding:60px 20px; max-width:1000px; margin:auto; opacity:0; transform: translateY(50px); transition: all 0.8s ease; }
+section.visible { opacity:1; transform: translateY(0); }
+
+h2 { color:#1e3a8a; margin-bottom:30px; text-align:center; font-size:2em; }
+
+/* Projects Grid */
+.projects { display:grid; grid-template-columns:repeat(auto-fit,minmax(300px,1fr)); gap:20px; }
+.project { background:white; padding:25px; border-radius:12px; box-shadow:0 8px 15px rgba(0,0,0,0.1); transition:0.3s; }
+.project:hover { transform: translateY(-10px) scale(1.05); box-shadow:0 15px 25px rgba(0,0,0,0.2); }
+.project h3 { margin-bottom:10px; color:#1e3a8a; }
+
+/* Skills */
+.skills { display:flex; flex-wrap:wrap; gap:12px; justify-content:center; }
+.skill { background:#1e40af; color:white; padding:7px 15px; border-radius:20px; transition:0.3s; }
+.skill:hover { background:#2563eb; cursor:pointer; }
+
+/* Links & Certificates */
+.links { display:flex; flex-wrap:wrap; gap:15px; justify-content:center; }
+.link-card { background:white; padding:15px 20px; border-radius:10px; box-shadow:0 5px 10px rgba(0,0,0,0.1); transition:0.3s; text-align:center; flex:1 1 200px; }
+.link-card:hover { transform: translateY(-5px); box-shadow:0 8px 15px rgba(0,0,0,0.15); }
+.link-card a { text-decoration:none; color:#1e3a8a; font-weight:bold; }
+
+/* Footer */
+footer { text-align:center; padding:30px; background:#1e3a8a; color:white; }
+footer a { color:#ffdd57; text-decoration:none; }
+footer a:hover { color:white; }
+
+/* Responsive */
+@media(max-width:600px){
+    header h1 { font-size:2em; }
+    h2 { font-size:1.6em; }
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Ahmed Ali Saber</h1>
+    <p>Junior AI & Machine Learning Engineer</p>
+    <p>
+        <a href="https://github.com/Ahmedalisaber0" target="_blank">GitHub</a> | 
+        <a href="https://www.linkedin.com/in/ahmed-ali-saber01/" target="_blank">LinkedIn</a> | 
+        <a href="mailto:ahmedalisaber21@gmail.com">Email</a> | 
+        <span>📞 +20 123 456 7890</span> | 
+        <span>📍 Elshaike, Kafr Elsheikh, Egypt</span>
+    </p>
+    <p><a href="https://flowcv.com/resume/5b66c2furr5h" class="btn-cv" target="_blank">View / Download CV</a></p>
+</header>
+
+<section class="fade-section">
+    <h2>About Me</h2>
+    <p style="text-align:center; max-width:800px; margin:auto;">
+        Junior AI & Machine Learning Engineer with hands-on experience in machine learning classification and computer vision projects. Skilled in Python, TensorFlow, OpenCV, and containerization with Docker. Experienced in deploying models with CI/CD pipelines and FastAPI applications.
+    </p>
+</section>
+
+<section class="fade-section">
+    <h2>Education</h2>
+    <ul style="max-width:800px; margin:auto; list-style: none; padding-left:0;">
+        <li>
+            <strong>Bachelor of Artificial Intelligence</strong>, Faculty of Artificial Intelligence, Kafr Elsheikh University (2019 – 2023)
+        </li>
+        <li>
+            <strong>Generative AI Engineer – Digital Egypt Pioneers Initiative (DEPI)</strong>: 6-month training in AI & Data Science – Generative AI Professional (12/2025)<br>
+            Earned the required skills to use generative AI professionally, explored fundamental ideas behind generative AI models, and gained knowledge on ethical implications of generative AI.
+        </li>
+    </ul>
+</section>
+
+<section class="fade-section">
+    <h2>Experience</h2>
+    <ul style="max-width:800px; margin:auto; list-style: none; padding-left:0;">
+        <li><strong>Generative AI Engineer – DEPI (12/2025)</strong>: 6-month AI & Data Science training – Generative AI Professional</li>
+        <li><strong>National Training Academy Internship (07/2023 – 11/2023)</strong>: Executed impactful AI projects</li>
+        <li><strong>Computer Vision Track – IEEE (11/2022 – 06/2023)</strong>: Specialized AI training</li>
+        <li><strong>Computer Vision Trainee – ITI (07/2022 – 08/2022)</strong>: Applied OpenCV, MediaPipe, feature extraction, object detection</li>
+    </ul>
+</section>
+
+<section class="fade-section">
+    <h2>Skills</h2>
+    <div class="skills">
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">OOP</div>
+        <div class="skill">TensorFlow</div>
+        <div class="skill">PyTorch</div>
+        <div class="skill">scikit-learn</div>
+        <div class="skill">NumPy</div>
+        <div class="skill">Pandas</div>
+        <div class="skill">OpenCV</div>
+        <div class="skill">YOLOv10/v11</div>
+        <div class="skill">U-Net</div>
+        <div class="skill">Docker</div>
+        <div class="skill">GitHub Actions</div>
+        <div class="skill">Flask</div>
+        <div class="skill">FastAPI</div>
+    </div>
+</section>
+
+<section class="fade-section">
+    <h2>Services</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Machine Learning Solutions</h3>
+            <p>Classification, regression, recommendation systems, data analysis, and predictive modeling using Python and scikit-learn.</p>
+        </div>
+        <div class="project">
+            <h3>Deep Learning & Computer Vision</h3>
+            <p>Image recognition, object detection, segmentation (YOLO, U-Net), and CNN-based solutions for real-world applications.</p>
+        </div>
+        <div class="project">
+            <h3>LLM & NLP Solutions</h3>
+            <p>Custom chatbots, text summarization, Q&A systems, fine-tuning GPT-like models, and NLP pipelines.</p>
+        </div>
+        <div class="project">
+            <h3>AI Agents & Automation</h3>
+            <p>Intelligent agents for multi-step tasks, API integrations, workflow automation, and personalized assistants.</p>
+        </div>
+        <div class="project">
+            <h3>AI Deployment & Production</h3>
+            <p>Deploy ML/DL models with FastAPI, Docker, CI/CD pipelines, and scalable production-ready AI systems.</p>
+        </div>
+    </div>
+</section>
+
+<section class="fade-section">
+    <h2>Projects</h2>
+    <div class="projects">
+        <div class="project">
+            <h3>Silent Voice Application (Graduation Project)</h3>
+            <p>Mobile app translating ASL to text/speech. NLP + CV + ML + CNN + mobile development. Recognized as one of the top projects at Kafr Elsheikh University.</p>
+        </div>
+        <div class="project">
+            <h3>Self-Driving Car Project</h3>
+            <p>Python + OpenCV system to detect traffic signs and enable autonomous car control.</p>
+        </div>
+        <div class="project">
+            <h3>Advanced Book Store API</h3>
+            <p>FastAPI app with JWT authentication, role-based access, CRUD operations, MySQL, Docker, CI/CD pipelines, and Swagger UI documentation.</p>
+        </div>
+    </div>
+</section>
+
+<section class="fade-section">
+    <h2>Professional Links</h2>
+    <div class="links">
+        <div class="link-card">
+            <a href="https://www.linkedin.com/in/ahmed-ali-saber01/" target="_blank">LinkedIn Profile</a>
+        </div>
+        <div class="link-card">
+            <a href="https://www.kaggle.com/ahmedalisaber12" target="_blank">Kaggle Profile</a>
+        </div>
+        <div class="link-card">
+            <a href="https://github.com/Ahmedalisaber0" target="_blank">GitHub Projects</a>
+        </div>
+    </div>
+</section>
+
+<footer>
+    &copy; 2026 Ahmed Ali Saber | <a href="mailto:ahmedalisaber21@gmail.com">Contact Me</a> | 📞 +20 123 456 7890 | 📍 Elshaike, Kafr Elsheikh, Egypt
+</footer>
+
+<script>
+// ScrollReveal محلي
+document.addEventListener("DOMContentLoaded", function(){
+    const sections = document.querySelectorAll('.fade-section');
+
+    const revealSection = (section) => {
+        const sectionTop = section.getBoundingClientRect().top;
+        const triggerPoint = window.innerHeight - 50;
+        if(sectionTop < triggerPoint){
+            section.classList.add('visible');
+        }
+    };
+
+    sections.forEach(section => revealSection(section));
+
+    window.addEventListener('scroll', () => {
+        sections.forEach(section => revealSection(section));
+    });
+});
+</script>
+
+</body>
+</html>
